@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Comparison</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .audio-container {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        h1 {
+            color: #333;
+        }
+        h2 {
+            color: #555;
+        }
+        .transcription {
+            background-color: #f5f5f5;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Audio Comparison</h1>
+    
+    <div class="transcription">
+        <h3>Transcribed Text:</h3>
+        <p>"hi this is my video recording and I'm going to convert this into my own voice using TTS so I'll be recording it and converting it so thank you very much"</p>
+    </div>
+    
+    <div class="audio-container">
+        <h2>Original Reference Audio</h2>
+        <audio controls>
+            <source src="reference_audio.wav" type="audio/wav">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    
+    <div class="audio-container">
+        <h2>Generated Audio (Using Chatterbox)</h2>
+        <audio controls>
+            <source src="generated_audio.wav" type="audio/wav">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+</body>
+</html>
